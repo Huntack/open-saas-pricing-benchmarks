@@ -1,0 +1,22 @@
+{
+  "dataset": "open-saas-pricing-benchmarks",
+  "maintainer": "Huntack",
+  "website": "https://huntack.com",
+  "currency": "USD",
+  "tools": [
+    {
+      "name": "Example CRM",
+      "category": "CRM",
+      "starting_monthly_price": 20,
+      "billing_cycle": "monthly",
+      "per_seat": true
+    },
+    {
+      "name": "Example Email Marketing",
+      "category": "Email Marketing",
+      "starting_monthly_price": 15,
+      "billing_cycle": "monthly",
+      "per_seat": false
+    }
+  ]
+}
